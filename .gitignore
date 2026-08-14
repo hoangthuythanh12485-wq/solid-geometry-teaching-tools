@@ -1,0 +1,16 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# WorkBuddy project artifacts
+.workbuddy/
+build_tmp/
+dist/
+dist-offline/
+github-pages/
+assets/
+
+# local node / env
+node_modules/
+.env
