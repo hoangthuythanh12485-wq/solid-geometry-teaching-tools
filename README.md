@@ -27,17 +27,18 @@
 
 ## 部署到 GitHub Pages（可选）
 
-想给学生 / 同事一个稳定网址？把本仓库开启 GitHub Pages 即可：
+已开启 GitHub Pages，任何人直接打开就能用（无需下载）：
 
-1. 仓库 → Settings → Pages → Source 选 `main` 分支根目录。
-2. 等待片刻，访问 `https://<你的用户名>.github.io/<仓库名>/solid-geometry-3d.html`。
+- **在线使用**：https://hoangthuythanh12485-wq.github.io/solid-geometry-teaching-tools/
+- 仓库根目录的 `index.html` 会自动跳转到工具本体 `solid-geometry-3d.html`。
 
-由于是纯静态单文件，也可以直接丢到任意静态托管（Vercel / Netlify / Surge）。
+仓库本身也是纯静态单文件，也可以直接丢到任意静态托管（Vercel / Netlify / Surge）。
 
 ## 目录结构
 
 ```
 solid-geometry-teaching-tools/
+├── index.html               # 入口页，自动跳转到工具本体（GitHub Pages 根目录）
 ├── solid-geometry-3d.html   # 工具本体（单文件，开箱即用）
 ├── LICENSE                  # MIT 开源协议
 └── README.md                # 本说明
